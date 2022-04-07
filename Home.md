@@ -1,1 +1,1 @@
-Welcome to the WhichApp wiki!
+Welcome to the ThatsApp wiki!
