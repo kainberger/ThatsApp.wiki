@@ -2,4 +2,4 @@ Have you ever written a WhatsApp and said to yourself "Man I love that Point-To-
 
 ***
 
-**_Have you ever been beaten by a wet spaghetti noodle by your girlfriend cuz she has a twin sister and you got confused and fucked her dad? Well that’s how it feels to use ThatsApp._**
+**_Have you ever been beaten with a wet spaghetti noodle by your girlfriend cuz she has a twin sister and you got confused and fucked her dad? Well that’s how it feels to use ThatsApp._**
